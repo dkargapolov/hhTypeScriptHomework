@@ -1,0 +1,20 @@
+{
+  "compilerOptions": {
+    "target": "es2020",              // Целевая версия JavaScript
+    "module": "commonjs",            // Используем CommonJS для модулей
+    "strict": true,                  // Включаем строгую типизацию
+    "esModuleInterop": true,         // Для совместимости с импортами
+    "skipLibCheck": true,            // Пропуск проверки библиотек
+    "forceConsistentCasingInFileNames": true,
+    "noEmit": true,                  // Не генерировать файлы .js, только проверка типов
+    "rootDir": "./",                 // Указываем корневую директорию проекта
+    "outDir": "./dist"               // Директория для скомпилированных файлов
+  },
+  "include": [
+    "part1/**/*.ts",                 // Включаем файлы из part1
+    "part2/**/*.ts"                  // Включаем файлы из part2
+  ],
+  "exclude": [
+    "node_modules"                   // Исключаем папку node_modules
+  ]
+}
